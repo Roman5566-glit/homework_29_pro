@@ -1,0 +1,4 @@
+{"event": "user.registered", "data": {"user_id": 42, "email": "free@kpi.ua"}}
+{"event": "user.deleted", "data": {"user_id": 42}}
+{"event": "order.created", "data": {"order_id": 777, "total": 2500.0, "status": "created"}}
+{"event": "order.paid", "data": {"order_id": 777, "status": "paid"}}
